@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chill Point Solution | AC Repair, Installation & Service in Surat</title>
+  <meta name="description" content="Chill Point Solution by Anand Chotaliya — AC repair, installation, jet service, chemical wash, gas refilling, underground copper piping, and washing machine & refrigerator repair in Surat, Gujarat. Call 6356143428." />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f8fc;
+      color: #111827;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* Header / Navbar */
+    header {
+      background: #0b192c;
+      color: #ffffff;
+      padding: 16px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #ffffff;
+    }
+
+    .logo span {
+      color: #38bdf8;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: #e2e8f0;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #38bdf8;
+    }
+
+    .nav-call-btn {
+      background: #0284c7;
+      color: #ffffff !important;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #0b192c 0%, #0f3a63 100%);
+      color: #ffffff;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      margin-bottom: 30px;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .btn-primary {
+      background: #0284c7;
+      color: #ffffff;
+    }
+
+    .btn-whatsapp {
+      background: #16a34a;
+      color: #ffffff;
+    }
+
+    .btn-outline {
+      border: 1px solid #94a3b8;
+      color: #ffffff;
+      background: transparent;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 2rem;
+      color: #0b192c;
+      margin-bottom: 8px;
+    }
+
+    .section-title p {
+      color: #475569;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 26px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      border-top: 4px solid #0284c7;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      color: #0b192c;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #475569;
+      font-size: 0.95rem;
+    }
+
+    /* Why Choose Us */
+    .features-box {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 36px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      text-align: center;
+    }
+
+    .feature-item h3 {
+      color: #0284c7;
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+    }
+
+    .feature-item p {
+      color: #475569;
+      font-size: 0.92rem;
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .contact-card {
+      background: #0b192c;
+      color: #ffffff;
+      padding: 32px;
+      border-radius: 12px;
+    }
+
+    .contact-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 16px;
+      color: #38bdf8;
+    }
+
+    .contact-info {
+      margin-bottom: 14px;
+      font-size: 1rem;
+    }
+
+    .contact-info a {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .cta-box {
+      background: #e0f2fe;
+      padding: 32px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border: 1px solid #bae6fd;
+    }
+
+    .cta-box h3 {
+      color: #0b192c;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .cta-box p {
+      color: #334155;
+      margin-bottom: 20px;
+    }
+
+    /* Footer */
+    footer {
+      background: #0b192c;
+      color: #94a3b8;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+
+    /* Mobile Floating Bar */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      border-top: 1px solid #cbd5e1;
+      padding: 10px;
+      gap: 10px;
+      z-index: 200;
+    }
+
+    .mobile-bar a {
+      flex: 1;
+      text-align: center;
+      padding: 10px;
+      border-radius: 6px;
+      font-weight: 600;
+      color: #ffffff;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+      .nav-links {
+        display: none;
+      }
+      .mobile-bar {
+        display: flex;
+      }
+      body {
+        padding-bottom: 65px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">Chill Point <span>Solution</span></a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:+916356143428" class="nav-call-btn">Call: 6356143428</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="hero-content">
+      <div class="badge">Trusted AC & Appliance Service in Surat</div>
+      <h1>Chill Point Solution</h1>
+      <p>
+        Fast, reliable AC installation, repair, jet service, chemical wash, gas refilling, underground copper piping, and washing machine &amp; refrigerator repair by <strong>Anand Chotaliya</strong>.
+      </p>
+      <div class="btn-group">
+        <a href="tel:+916356143428" class="btn btn-primary">Call Now: 6356143428</a>
+        <a href="https://wa.me/916356143428?text=Hello%20Anand,%20I%20need%20AC%20service%20in%20Surat." class="btn btn-whatsapp" target="_blank">WhatsApp Us</a>
+        <a href="mailto:anandchotaliya46@gmail.com" class="btn btn-outline">Email Us</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>Residential and commercial cooling &amp; appliance solutions across Surat</p>
+    </div>
+    <div class="services-grid">
+      <div class="card">
+        <h3>AC Installation &amp; Uninstallation</h3>
+        <p>Safe, neat fitting and shifting for Split and Window ACs across homes, offices, and shops.</p>
+      </div>
+      <div class="card">
+        <h3>AC Repair &amp; Troubleshooting</h3>
+        <p>Cooling issues, PCB fault diagnosis, compressor checks, water leakage fixes, and sensor replacements.</p>
+      </div>
+      <div class="card">
+        <h3>AC Jet Service &amp; Chemical Wash</h3>
+        <p>Deep cleaning for indoor and outdoor coils to restore cooling efficiency and reduce electricity bills.</p>
+      </div>
+      <div class="card">
+        <h3>Gas Charging &amp; Refilling</h3>
+        <p>Leak testing, vacuuming, and refrigerant gas refilling for optimal AC cooling performance.</p>
+      </div>
+      <div class="card">
+        <h3>Underground Copper Piping</h3>
+        <p>Clean, concealed copper pipe laying and insulation for new construction and renovation sites.</p>
+      </div>
+      <div class="card">
+        <h3>Washing Machine &amp; Fridge Repair</h3>
+        <p>Repair and servicing for top-load/front-load washing machines and refrigerators of all major brands.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why-us">
+    <div class="section-title">
+      <h2>Why Choose Chill Point Solution?</h2>
+    </div>
+    <div class="features-box">
+      <div class="feature-item">
+        <h3>Experienced Technician</h3>
+        <p>Handled directly by Anand Chotaliya with proper tools and fault diagnosis.</p>
+      </div>
+      <div class="feature-item">
+        <h3>All Major Brands</h3>
+        <p>O General, LG, Samsung, Voltas, Panasonic, Lloyd, Carrier, Hitachi, Haier &amp; more.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Honest Pricing</h3>
+        <p>Clear inspection and transparent service charges with no hidden costs.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Quick Service in Surat</h3>
+        <p>Prompt doorstep visits for both residential and commercial locations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="section-title">
+      <h2>Contact Us</h2>
+      <p>Book your AC or appliance service today</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Chill Point Solution</h3>
+        <p class="contact-info"><strong>Owner:</strong> Anand Chotaliya</p>
+        <p class="contact-info"><strong>Phone / WhatsApp:</strong> <a href="tel:+916356143428">+91 6356143428</a></p>
+        <p class="contact-info"><strong>Email:</strong> <a href="mailto:anandchotaliya46@gmail.com">anandchotaliya46@gmail.com</a></p>
+        <p class="contact-info"><strong>Service Area:</strong> Surat, Gujarat</p>
+      </div>
+      <div class="cta-box">
+        <h3>Need Urgent AC Repair?</h3>
+        <p>Call or message us on WhatsApp directly for fast booking and doorstep service in Surat.</p>
+        <div class="btn-group" style="justify-content: flex-start;">
+          <a href="tel:+916356143428" class="btn btn-primary">Call 6356143428</a>
+          <a href="https://wa.me/916356143428?text=Hello%20Chill%20Point%20Solution,%20I%20want%20to%20book%20a%20service." class="btn btn-whatsapp" target="_blank">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Chill Point Solution | Anand Chotaliya | Surat, Gujarat</p>
+  </footer>
+
+  <!-- Mobile Sticky Action Bar -->
+  <div class="mobile-bar">
+    <a href="tel:+916356143428" style="background:#0284c7;">Call Now</a>
+    <a href="https://wa.me/916356143428?text=Hello%20Anand,%20I%20need%20AC%20service." style="background:#16a34a;" target="_blank">WhatsApp</a>
+  </div>
+
+</body>
+</html>
